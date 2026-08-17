@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "134984785477",
+    "project_id": "worklink-e8914",
+    "storage_bucket": "worklink-e8914.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:134984785477:android:aaffc0160cc3a813e04d2c",
+        "android_client_info": {
+          "package_name": "com.nibm.worklink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgJ__68ukS0TUO34e1Z7nRHaayqSUSyrk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
